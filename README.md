@@ -1,7 +1,7 @@
 # Portfolio Website
 A simple portfolio website created to demonstrate my projects, skills, and experience.
 # Live Site
-https://github.com/tigOrp/tigOrp.github.io
+https://tigorp.github.io/
 # Technologies
 - HTML
 - CSS
